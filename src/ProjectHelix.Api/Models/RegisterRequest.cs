@@ -1,0 +1,16 @@
+// src/ProjectHelix.Api/Models/RegisterRequest.cs
+
+using System.ComponentModel.DataAnnotations;
+
+public class RegisterRequest
+{
+    [Required]
+    public string FullName { get; set; } = string.Empty;
+
+    [Required]
+    [EmailAddress]
+    public string Email { get; set; } = string.Empty;
+
+    [Required]
+    public string Password { get; set; } = string.Empty;
+}

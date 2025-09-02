@@ -1,0 +1,51 @@
+# Ficheiro .gitignore robusto para projetos .NET (C#)
+
+## Ficheiros e pastas gerados pelo sistema operativo
+*.swp
+*~
+._*
+.DS_Store
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+
+## Ficheiros e pastas gerados pelo Rider e outras IDEs
+.idea/
+
+## Ficheiros e pastas gerados pelo Visual Studio e VS Code
+.vs/
+.vscode/
+*.user
+*.suo
+*.sln.docstates
+
+## Ficheiros de compilação do .NET
+obj/
+bin/
+
+## Ficheiros de log e de cache
+*.log
+*.log.*
+*.log.1
+logs/
+LogFiles/
+
+## Ficheiros de teste
+test-results/
+*.trx
+
+## Ficheiros de pacotes NuGet
+*.nupkg
+*.snupkg
+packages/
+!packages/repositories.config
+
+## Outros
+*.pid
+*.seed
+*.pid.lock
+
+# Ignorar o ficheiro de segredos do utilizador
+user-secrets.json
+secrets.json
